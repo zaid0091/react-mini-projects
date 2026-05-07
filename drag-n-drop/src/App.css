@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+  color:black;
+}
+
+.container {
+  width: 400px;
+  margin: 60px auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+.item {
+  background: white;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  cursor: grab;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
